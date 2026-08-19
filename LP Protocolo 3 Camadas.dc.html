@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&amp;family=Karla:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+  html,body{margin:0;padding:0;background:#F1EFE8}
+  a{color:#2C4A38;text-decoration:none}
+  a:hover{color:#3E5C48;text-decoration:underline}
+</style>
+</helmet>
+<div style="font-family:'Karla',sans-serif;background:#F1EFE8;color:#24312A;line-height:1.6;font-size:16px">
+
+  <!-- NAV -->
+  <div style="max-width:1140px;margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+    <div style="font-family:'Lora',serif;font-size:20px;font-weight:600;color:#22392B">STUDIO NIDO ALENCAR</div>
+    <a href="{{ waLink }}" target="_blank" style="background:#3E5C48;color:#fff;border-radius:999px;padding:10px 22px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase" style-hover="background:#2C4A38;color:#fff;text-decoration:none">Agendar avaliação</a>
+  </div>
+
+  <!-- HERO -->
+  <section data-screen-label="Hero" style="max-width:1140px;margin:0 auto;padding:36px 24px 80px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:22px">
+      <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#3E5C48;font-weight:700">FISIOTERAPIA EM RIBEIRÃO PE</div>
+      <h1 style="font-family:'Lora',serif;font-weight:600;font-size:52px;line-height:1.12;margin:0;color:#22392B;text-wrap:pretty">{{ headline }}</h1>
+      <p style="margin:0;font-size:18px;color:#4A5548;max-width:46ch">Ondas de choque para desinflamar. Ventosa e acupuntura para soltar. Pilates clínico para fortalecer.</p>
+      <p style="margin:0;font-size:18px;color:#4A5548;max-width:46ch">Tudo no mesmo plano, com o mesmo fisioterapeuta acompanhando. Em Riberão PE</p>
+      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+        <a href="{{ waLink }}" target="_blank" style="background:#3E5C48;color:#fff;border-radius:999px;padding:16px 32px;font-size:15px;font-weight:700;letter-spacing:.04em" style-hover="background:#2C4A38;color:#fff;text-decoration:none">Agendar minha avaliação</a>
+      </div>
+      <div style="font-size:13px;color:#66705F">Resposta no WhatsApp em até 1 hora útil • Avaliação com plano de tratamento por escrito • Sem compromisso de fechar pacote</div>
+    </div>
+    <div style="display:flex;gap:24px;align-items:center;justify-content:flex-end">
+      <div style="width:320px;height:430px;flex:none">
+        <image-slot id="hero-foto" shape="pill" placeholder="Foto real da fisioterapeuta ou do studio (não usar banco de imagens)" src="uploads/pasted-1787172251405-0.png"></image-slot>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px;width:180px">
+        <div style="background:#fff;border-radius:20px;padding:18px 20px;text-align:center;box-shadow:0 1px 0 rgba(34,57,43,.06)">
+          <div style="font-family:'Lora',serif;font-size:26px;color:#22392B">2000</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#66705F">pacientes atendidos</div>
+        </div>
+        <div style="background:#fff;border-radius:20px;padding:18px 20px;text-align:center;box-shadow:0 1px 0 rgba(34,57,43,.06)">
+          <div style="font-family:'Lora',serif;font-size:26px;color:#22392B">10</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#66705F">anos em [cidade]</div>
+        </div>
+        <div style="background:#fff;border-radius:20px;padding:18px 20px;text-align:center;box-shadow:0 1px 0 rgba(34,57,43,.06)">
+          <div style="font-family:'Lora',serif;font-size:26px;color:#22392B">9,5</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#66705F">no Google</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELO CREFITO STRIP -->
+  <div style="background:#fff">
+    <div style="max-width:1140px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#4A5548">
+      <span style="width: 8px; height: 8px; border-radius: 50%; background: rgb(62, 92, 72); flex: 0 0 auto;"></span>
+      Responsável técnico: ROSENILDO ALENCAR · CREFITO 909090-00</div>
+  </div>
+
+  <!-- ABERTURA / PROPOSTA DE VALOR -->
+  <section data-screen-label="Proposta de valor" style="max-width:1140px;margin:0 auto;padding:88px 24px;display:grid;grid-template-columns:1fr .9fr;gap:64px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#3E5C48;font-weight:700">Por que a dor volta</div>
+      <h2 style="font-family:'Lora',serif;font-weight:600;font-size:36px;line-height:1.2;margin:0;color:#22392B;text-wrap:pretty">A maioria dos tratamentos para dor para na primeira camada.</h2>
+      <p style="margin:0;color:#4A5548">Você faz uma massagem, sai leve, dorme bem. Aí volta a trabalhar, carregar peso, sentar oito horas — e em uma semana a dor está de volta no mesmo lugar.</p>
+      <p style="margin:0;color:#4A5548">Não é que não funcionou. É que só desinflamar não sustenta. O músculo continua travado e a estrutura continua fraca.</p>
+      <p style="margin:0;color:#24312A;font-weight:600">Aqui a gente trata as três camadas na ordem certa: tira a inflamação, solta o que está travado e fortalece pra dor não ter por onde voltar.</p>
+    </div>
+    <div style="display:flex;gap:18px;justify-content:center">
+      <div style="width:180px;height:340px;margin-top:36px"><image-slot id="abertura-1" shape="pill" placeholder="Foto do atendimento" src="uploads/pasted-1787171866796-0.png"></image-slot></div>
+      <div style="width:180px;height:340px"><image-slot id="abertura-2" shape="pill" placeholder="Foto do studio" src="uploads/pasted-1787171873683-0.png"></image-slot></div>
+    </div>
+  </section>
+
+  <!-- DOR -->
+  <section data-screen-label="Identificação da dor" style="background:#fff">
+    <div style="max-width:940px;margin:0 auto;padding:88px 24px;display:flex;flex-direction:column;gap:36px">
+      <div style="text-align:center;display:flex;flex-direction:column;gap:14px">
+        <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#3E5C48;font-weight:700">Isso soa familiar?</div>
+        <h2 style="font-family:'Lora',serif;font-weight:600;font-size:36px;line-height:1.2;margin:0;color:#22392B">Se você chegou até aqui, provavelmente já passou por isso:</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <div style="background:#F1EFE8;border-radius:16px;padding:18px 22px;display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;font-weight:700;flex:none">—</span><span>Você já perdeu a conta de quantas vezes disse "amanhã eu resolvo isso"</span></div>
+        <div style="background:#F1EFE8;border-radius:16px;padding:18px 22px;display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;font-weight:700;flex:none">—</span><span>Acorda mais cansado do que foi dormir, porque passou a noite procurando posição</span></div>
+        <div style="background:#F1EFE8;border-radius:16px;padding:18px 22px;display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;font-weight:700;flex:none">—</span><span>Já tomou anti-inflamatório mais vezes esse ano do que gostaria de admitir</span></div>
+        <div style="background:#F1EFE8;border-radius:16px;padding:18px 22px;display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;font-weight:700;flex:none">—</span><span>Fez sessão de massagem, saiu ótimo, e em cinco dias estava tudo igual</span></div>
+        <div style="background:#F1EFE8;border-radius:16px;padding:18px 22px;display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;font-weight:700;flex:none">—</span><span>Evita academia com medo de piorar — e sabe que parado piora também</span></div>
+        <div style="background:#F1EFE8;border-radius:16px;padding:18px 22px;display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;font-weight:700;flex:none">—</span><span>Já ouviu "é só postura" e ninguém te explicou o que fazer na prática</span></div>
+        <div style="background:#F1EFE8;border-radius:16px;padding:18px 22px;display:flex;gap:12px;align-items:flex-start;grid-column:1 / -1"><span style="color:#3E5C48;font-weight:700;flex:none">—</span><span>Tem medo de que daqui a alguns anos isso vire cirurgia</span></div>
+      </div>
+      <p style="margin:0;text-align:center;font-family:'Lora',serif;font-size:22px;color:#22392B">Não é frescura e não está na sua cabeça. Só está sendo tratado pela metade.</p>
+    </div>
+  </section>
+
+  <!-- SOLUÇÃO — PROTOCOLO 3 CAMADAS -->
+  <section data-screen-label="Protocolo 3 Camadas" style="background:#2C4A38;color:#EDEFE6">
+    <div style="max-width:1140px;margin:0 auto;padding:96px 24px;display:flex;flex-direction:column;gap:44px">
+      <div style="text-align:center;display:flex;flex-direction:column;gap:14px;max-width:720px;margin:0 auto">
+        <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#A9C3AE;font-weight:700">O Protocolo 3 Camadas</div>
+        <h2 style="font-family:'Lora',serif;font-weight:600;font-size:38px;line-height:1.2;margin:0;color:#fff">A dor crônica não tem uma causa só. Por isso um recurso sozinho não resolve.</h2>
+        <p style="margin:0;color:#C6D4C4">O Protocolo 3 Camadas trata na sequência:</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px">
+        <div style="background:#fff;color:#24312A;border-radius:24px 24px 96px 24px;padding:36px 30px;display:flex;flex-direction:column;gap:14px">
+          <div style="width:52px;height:52px;border-radius:50%;background:#EDEFE6;display:flex;align-items:center;justify-content:center;font-family:'Lora',serif;font-size:22px;color:#2C4A38">1</div>
+          <h3 style="margin:0;font-family:'Lora',serif;font-weight:600;font-size:20px;color:#22392B">Desinflamar e tirar a dor aguda</h3>
+          <p style="margin:0;font-size:15px;color:#4A5548">Terapia por <strong>ondas de choque</strong> aplicada no ponto exato identificado na avaliação. É o que permite você se mover de novo sem compensar.</p>
+        </div>
+        <div style="background:#fff;color:#24312A;border-radius:24px 24px 96px 24px;padding:36px 30px;display:flex;flex-direction:column;gap:14px">
+          <div style="width:52px;height:52px;border-radius:50%;background:#EDEFE6;display:flex;align-items:center;justify-content:center;font-family:'Lora',serif;font-size:22px;color:#2C4A38">2</div>
+          <h3 style="margin:0;font-family:'Lora',serif;font-weight:600;font-size:20px;color:#22392B">Soltar o que está travado</h3>
+          <p style="margin:0;font-size:15px;color:#4A5548"><strong>Ventosaterapia</strong> e <strong>acupuntura</strong> para liberar tensão profunda, melhorar circulação local e desativar os pontos-gatilho que puxam a dor de volta.</p>
+        </div>
+        <div style="background:#fff;color:#24312A;border-radius:24px 24px 96px 24px;padding:36px 30px;display:flex;flex-direction:column;gap:14px">
+          <div style="width:52px;height:52px;border-radius:50%;background:#EDEFE6;display:flex;align-items:center;justify-content:center;font-family:'Lora',serif;font-size:22px;color:#2C4A38">3</div>
+          <h3 style="margin:0;font-family:'Lora',serif;font-weight:600;font-size:20px;color:#22392B">Fortalecer pra não voltar</h3>
+          <p style="margin:0;font-size:15px;color:#4A5548"><strong>Pilates clínico</strong> com exercício prescrito para o seu caso — não aula genérica em turma cheia. É essa camada que faz o resultado durar.</p>
+        </div>
+      </div>
+      <div style="max-width:720px;margin:0 auto;text-align:center;display:flex;flex-direction:column;gap:18px">
+        <p style="margin:0;color:#C6D4C4">A diferença é ordem e continuidade: quem faz só a camada 1 alivia e regride. Quem pula direto pra camada 3 treina em cima de uma inflamação e piora.</p>
+        <p style="margin:0;color:#fff;font-weight:600">Aqui as três acontecem na mesma casa, com a mesma fisioterapeuta acompanhando sua evolução do começo ao fim.</p>
+        <div><a href="{{ waLink }}" target="_blank" style="display:inline-block;background:#fff;color:#2C4A38;border-radius:999px;padding:15px 32px;font-size:15px;font-weight:700" style-hover="background:#EDEFE6;color:#22392B;text-decoration:none">Quero começar pela avaliação</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section data-screen-label="Benefícios" style="max-width:1140px;margin:0 auto;padding:96px 24px;display:flex;flex-direction:column;gap:40px">
+    <div style="display:flex;flex-direction:column;gap:14px;max-width:640px">
+      <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#3E5C48;font-weight:700">O que muda pra você</div>
+      <h2 style="font-family:'Lora',serif;font-weight:600;font-size:36px;line-height:1.2;margin:0;color:#22392B">Tratamento que evolui, em vez de recomeçar toda semana</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px 40px">
+      <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #DDD9CB;padding-top:20px"><span style="color:#3E5C48;font-family:'Lora',serif;font-size:18px;flex:none">✓</span><p style="margin:0"><strong>Você para de repetir tratamento</strong> — em vez de voltar à estaca zero a cada crise, evolui de fase em fase</p></div>
+      <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #DDD9CB;padding-top:20px"><span style="color:#3E5C48;font-family:'Lora',serif;font-size:18px;flex:none">✓</span><p style="margin:0"><strong>Sabe exatamente onde está</strong> — plano por escrito, com objetivo e prazo de reavaliação, não sessão solta</p></div>
+      <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #DDD9CB;padding-top:20px"><span style="color:#3E5C48;font-family:'Lora',serif;font-size:18px;flex:none">✓</span><p style="margin:0"><strong>Não precisa correr três endereços</strong> — fisio, agulha e Pilates no mesmo lugar, no mesmo horário reservado</p></div>
+      <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #DDD9CB;padding-top:20px"><span style="color:#3E5C48;font-family:'Lora',serif;font-size:18px;flex:none">✓</span><p style="margin:0"><strong>Atendimento com hora marcada e olhar em cima de você</strong> — [INSERIR Nº MÁXIMO DE PESSOAS POR HORÁRIO], não turma cheia</p></div>
+      <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #DDD9CB;padding-top:20px"><span style="color:#3E5C48;font-family:'Lora',serif;font-size:18px;flex:none">✓</span><p style="margin:0"><strong>Volta a fazer o que parou de fazer</strong> — carregar o filho no colo, viajar de carro, treinar, dormir a noite inteira</p></div>
+      <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #DDD9CB;padding-top:20px"><span style="color:#3E5C48;font-family:'Lora',serif;font-size:18px;flex:none">✓</span><p style="margin:0"><strong>Reduz a dependência de anti-inflamatório</strong> para as dores do dia a dia</p></div>
+      <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #DDD9CB;padding-top:20px;grid-column:1 / -1"><span style="color:#3E5C48;font-family:'Lora',serif;font-size:18px;flex:none">✓</span><p style="margin:0"><strong>Constrói corpo que aguenta</strong> — a camada 3 existe justamente pra você não precisar voltar daqui a seis meses</p></div>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL -->
+  <section data-screen-label="Prova social" style="background:#fff">
+    <div style="max-width:1140px;margin:0 auto;padding:88px 24px;display:flex;flex-direction:column;gap:44px">
+      <div style="text-align:center;font-family:'Lora',serif;font-size:24px;color:#22392B">+ 25.000 pacientes • 15 Anos em RIBEIRÃO PE • Nota 9,9 no Google</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px">
+        <figure style="margin:0;background:#F1EFE8;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:16px">
+          <div style="font-family:'Lora',serif;font-size:34px;line-height:0;color:#3E5C48;height:14px">"</div>
+          <blockquote style="margin:0;font-size:15px;color:#4A5548">“Ambiente lindo, atendimento impecável e um cuidado que faz toda diferença. Amei a experiência no Studio Nido Alencar!”</blockquote>
+          <figcaption style="font-weight:700;color:#22392B">CARLA , 25 ANOS</figcaption>
+        </figure>
+        <figure style="margin:0;background:#F1EFE8;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:16px">
+          <div style="font-family:'Lora',serif;font-size:34px;line-height:0;color:#3E5C48;height:14px">"</div>
+          <blockquote style="margin:0;font-size:15px;color:#4A5548"><p>“Experiência maravilhosa do início ao fim. Atendimento cuidadoso, ambiente sofisticado e um resultado que superou minhas expectativas!”</p></blockquote>
+          <figcaption style="font-weight:700;color:#22392B">JOSÉ , 30 ANOS</figcaption>
+        </figure>
+        <figure style="margin:0;background:#F1EFE8;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:16px">
+          <div style="font-family:'Lora',serif;font-size:34px;line-height:0;color:#3E5C48;height:14px">"</div>
+          <blockquote style="margin:0;font-size:15px;color:#4A5548"><p>“Cada detalhe transmite cuidado e profissionalismo. Saí encantada com o atendimento e com toda a experiência!”</p></blockquote>
+          <figcaption style="font-weight:700;color:#22392B">JULIA , 19 ANOS</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE A PROFISSIONAL -->
+  <section data-screen-label="Sobre a profissional" style="max-width:1140px;margin:0 auto;padding:96px 24px;display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center">
+    <div style="width:300px;height:400px;justify-self:center"><image-slot id="profissional" shape="pill" placeholder="Foto real da fisioterapeuta" src="uploads/pasted-1787172251405-0.png"></image-slot></div>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#3E5C48;font-weight:700">Quem acompanha você</div>
+      <h2 style="font-family:'Lora',serif;font-weight:600;font-size:36px;line-height:1.2;margin:0;color:#22392B">ROSENILDO ALENCAR</h2>
+      <p style="margin:0;color:#4A5548">CREFITO 00000-0, especialista em FISIOTERAPIA , VENTOSA , 15 Anos atendendo dor crônica em RIBEIRÃO PE</p>
+      <p style="margin:0;color:#4A5548">Do primeiro dia à alta, é o mesmo profissional que avalia, aplica as três camadas e acompanha sua evolução.</p>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section data-screen-label="Oferta" style="background:#fff">
+    <div style="max-width:1140px;margin:0 auto;padding:96px 24px;display:flex;flex-direction:column;gap:48px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:stretch">
+        <div style="background:#2C4A38;color:#EDEFE6;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:18px">
+          <h2 style="font-family:'Lora',serif;font-weight:600;font-size:28px;line-height:1.25;margin:0;color:#fff">O que você recebe na Avaliação Inicial</h2>
+          <div style="display:flex;flex-direction:column;gap:12px;font-size:15px">
+            <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#A9C3AE;flex:none">✓</span>Anamnese completa e testes funcionais para achar a origem da dor (não só onde dói)</div>
+            <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#A9C3AE;flex:none">✓</span>Definição de quais camadas o seu caso precisa e em que ordem</div>
+            <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#A9C3AE;flex:none">✓</span><span><strong>Plano de tratamento por escrito</strong>, com objetivo, frequência sugerida e data de reavaliação</span></div>
+            <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#A9C3AE;flex:none">✓</span>Orientação do que fazer em casa até a primeira sessão</div>
+          </div>
+          <div style="border-top:1px solid rgba(255,255,255,.2);padding-top:16px;font-size:15px"><strong>Investimento na avaliação:</strong> R$ 220,00</div>
+        </div>
+        <div style="background:#F1EFE8;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:18px">
+          <h3 style="font-family:'Lora',serif;font-weight:600;font-size:24px;margin:0;color:#22392B">Como funciona</h3>
+          <div style="display:flex;flex-direction:column;gap:14px;font-size:15px;color:#4A5548">
+            <div style="display:flex;gap:14px;align-items:flex-start"><span style="width:26px;height:26px;border-radius:50%;background:#3E5C48;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:none">1</span><span><strong style="color:#22392B">Você chama no WhatsApp</strong> e responde 3 perguntas rápidas</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start"><span style="width:26px;height:26px;border-radius:50%;background:#3E5C48;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:none">2</span><span><strong style="color: rgb(34, 57, 43);">Avaliação presencial</strong> de 30min no studio</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start"><span style="width:26px;height:26px;border-radius:50%;background:#3E5C48;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:none">3</span><span><strong style="color:#22392B">Você recebe o plano</strong> — e decide com calma, sem pressão</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start"><span style="width:26px;height:26px;border-radius:50%;background:#3E5C48;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:none">4</span><span><strong style="color: rgb(34, 57, 43);">Tratamento</strong> com reavaliação a cada 10 sessões</span></div>
+            <div style="display:flex;gap:14px;align-items:flex-start"><span style="width:26px;height:26px;border-radius:50%;background:#3E5C48;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:none">5</span><span><strong style="color:#22392B">Alta com plano de manutenção</strong> — o objetivo é você não precisar de nós pra sempre</span></div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <h3 style="font-family:'Lora',serif;font-weight:600;font-size:24px;margin:0;color:#22392B;text-align:center">Planos</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px">
+          <div style="border:1px solid #DDD9CB;border-radius:20px;padding:28px;text-align:center;display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#66705F">Sessão avulsa</div>
+            <div style="font-family:'Lora',serif;font-size:26px;color:#22392B">R$ 999,99</div>
+          </div>
+          <div style="border:2px solid #3E5C48;border-radius:20px;padding:28px;text-align:center;display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#66705F">PACOTE 5 SESSÕES</div>
+            <div style="font-family:'Lora',serif;font-size:26px;color:#22392B">R$ 999,99</div>
+            <div style="font-size:13px;color:#66705F">(R$ [X] por mês)</div>
+          </div>
+          <div style="border:1px solid #DDD9CB;border-radius:20px;padding:28px;text-align:center;display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#66705F">PLANO MENSAL PILATES CLÍNICO X/SEMANA</div>
+            <div style="font-family:'Lora',serif;font-size:26px;color:#22392B">R$ 999,99</div>
+          </div>
+        </div>
+        <div style="text-align:center;font-size:14px;color:#66705F">Pix, cartão em até 12x e recibo para reembolso de convênio.</div>
+      </div>
+      <div style="background:#F1EFE8;border-radius:24px;padding:36px 40px;display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center">
+        <div style="font-family:'Lora',serif;font-size:20px;color:#22392B">O custo de continuar como está:</div>
+        <p style="margin:0;color:#4A5548;max-width:64ch">Faça a conta do que você já gastou em massagem avulsa, pomada, anti-inflamatório e sessão que não teve continuidade nos últimos 12 meses. Provavelmente já deu mais que um pacote — e a dor continua aí.</p>
+        <a href="{{ waLink }}" target="_blank" style="display:inline-block;background:#3E5C48;color:#fff;border-radius:999px;padding:15px 32px;font-size:15px;font-weight:700;margin-top:8px" style-hover="background:#2C4A38;color:#fff;text-decoration:none">Agendar avaliação no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBJEÇÕES -->
+  <section data-screen-label="Objeções" style="max-width:1140px;margin:0 auto;padding:96px 24px;display:flex;flex-direction:column;gap:40px">
+    <div style="text-align:center;display:flex;flex-direction:column;gap:14px">
+      <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#3E5C48;font-weight:700">Talvez você esteja pensando…</div>
+      <h2 style="font-family:'Lora',serif;font-weight:600;font-size:36px;margin:0;color:#22392B">Respostas honestas pras dúvidas mais comuns</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div style="background:#fff;border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:10px"><div style="font-family:'Lora',serif;font-size:18px;color:#22392B">"Mas eu já fiz fisioterapia e não resolveu."</div><p style="margin:0;font-size:15px;color:#4A5548">É a frase que mais ouvimos aqui. Na maioria das vezes o tratamento parou na primeira camada — aliviou e encerrou, sem a fase de fortalecimento. Sem a camada 3, a dor tem para onde voltar. Na avaliação a gente te mostra exatamente qual etapa ficou faltando.</p></div>
+      <div style="background:#fff;border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:10px"><div style="font-family:'Lora',serif;font-size:18px;color:#22392B">"Mas está caro."</div><p style="margin:0;font-size:15px;color:#4A5548">Entendemos. Só compare com o que você já vem pagando parcelado em sessão avulsa, remédio e dia de trabalho perdido. E se o pacote não couber agora, a gente monta a frequência possível — melhor começar em ritmo menor do que não começar.</p></div>
+      <div style="background:#fff;border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:10px"><div style="font-family:'Lora',serif;font-size:18px;color:#22392B">"Mas eu não tenho tempo."</div><p style="margin:0;font-size:15px;color:#4A5548">Por isso o atendimento é com hora marcada e as três abordagens acontecem no mesmo endereço, no mesmo horário. Você não perde a manhã indo em três lugares. Temos horários [INSERIR: antes das 8h / após as 18h / sábado].</p></div>
+      <div style="background:#fff;border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:10px"><div style="font-family:'Lora',serif;font-size:18px;color:#22392B">"Mas eu tenho medo de agulha."</div><p style="margin:0;font-size:15px;color:#4A5548">Justo. A agulha da acupuntura é filiforme — muito mais fina que a de injeção, e a maioria dos pacientes relata não sentir a inserção. E ela é opcional: se você não quiser, montamos o protocolo com os outros recursos.</p></div>
+      <div style="background:#fff;border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:10px"><div style="font-family:'Lora',serif;font-size:18px;color:#22392B">"Mas a onda de choque não dói?"</div><p style="margin:0;font-size:15px;color:#4A5548">Existe desconforto durante a aplicação, e a intensidade é regulada com você em tempo real. Você fala, a gente ajusta. A sessão é curta e a maioria dos pacientes relata alívio já nas horas seguintes.</p></div>
+      <div style="background:#fff;border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:10px"><div style="font-family:'Lora',serif;font-size:18px;color:#22392B">"Mas será que serve pro meu caso?"</div><p style="margin:0;font-size:15px;color:#4A5548">Talvez não sirva — e a gente vai te dizer. Se a avaliação indicar que seu caso precisa de investigação médica ou de outra especialidade primeiro, você sai daqui com o encaminhamento, não com um pacote empurrado.</p></div>
+    </div>
+  </section>
+
+  <!-- GARANTIA + URGÊNCIA -->
+  <section data-screen-label="Garantia e urgência" style="background:#fff">
+    <div style="max-width:1140px;margin:0 auto;padding:88px 24px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:start">
+      <div style="display:flex;flex-direction:column;gap:18px">
+        <h2 style="font-family:'Lora',serif;font-weight:600;font-size:32px;line-height:1.2;margin:0;color:#22392B">O que a gente garante é o processo</h2>
+        <p style="margin:0;color:#4A5548">Não existe tratamento sério que garanta resultado — e quem promete cura está mentindo pra você.</p>
+        <div style="display:flex;flex-direction:column;gap:12px;font-size:15px;color:#4A5548">
+          <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;flex:none">✓</span><span><strong style="color:#22392B">Plano por escrito</strong> antes de você pagar qualquer pacote</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;flex:none">✓</span><span><strong style="color:#22392B">Reavaliação a cada 10 sessões</strong> — se não estiver evoluindo, o plano muda</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;flex:none">✓</span><span><strong style="color:#22392B">Sem fidelidade e sem multa</strong> — pacote não usado por motivo de saúde fica como crédito</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;flex:none">✓</span><span><strong style="color:#22392B">Encaminhamento honesto</strong> — se não for caso pra fisioterapia, a gente te direciona</span></div>
+          <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#3E5C48;flex:none">✓</span><span><strong style="color:#22392B">Sempre com o mesmo profissional</strong>, do primeiro dia à alta</span></div>
+        </div>
+      </div>
+      <div style="background:#F1EFE8;border:1px solid #DDD9CB;border-radius:24px;padding:34px;display:flex;flex-direction:column;gap:14px">
+        <div style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#3E5C48;font-weight:700">Agenda limitada</div>
+        <p style="margin:0;font-size:15px;color:#4A5548">Atendimento com hora marcada e no máximo 20 pessoas por horário — o que limita a agenda a novos pacientes por semana.</p>
+        <p style="margin:0;font-size:15px;color:#4A5548">Os horários de início da manhã e fim da tarde são os primeiros a fechar. Se o seu horário possível é esse, vale chamar hoje.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section data-screen-label="FAQ" style="max-width:760px;margin:0 auto;padding:96px 24px;display:flex;flex-direction:column;gap:36px">
+    <h2 style="font-family:'Lora',serif;font-weight:600;font-size:36px;margin:0;color:#22392B;text-align:center">Perguntas frequentes</h2>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div style="background:#fff;border-radius:16px;overflow:hidden">
+        <div onClick="{{ t0 }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;cursor:pointer;font-weight:700;color:#22392B">Preciso de pedido médico para começar?<span style="font-family:'Lora',serif;font-size:20px;color:#3E5C48">{{ i0 }}</span></div>
+        <sc-if value="{{ o0 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:0 26px 22px;color:#4A5548;font-size:15px">Não. Fisioterapeuta tem autonomia para avaliar e tratar. Se você já tem exame ou laudo, traga — ajuda a acelerar a avaliação.</p></sc-if>
+      </div>
+      <div style="background:#fff;border-radius:16px;overflow:hidden">
+        <div onClick="{{ t1 }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;cursor:pointer;font-weight:700;color:#22392B">Quanto tempo até eu sentir diferença?<span style="font-family:'Lora',serif;font-size:20px;color:#3E5C48">{{ i1 }}</span></div>
+        <sc-if value="{{ o1 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:0 26px 22px;color:#4A5548;font-size:15px">Depende do caso e do tempo que você convive com a dor. Muitos pacientes relatam alívio nas primeiras sessões, mas o resultado que dura vem com a camada de fortalecimento. Na avaliação você recebe uma estimativa realista pro seu caso — não um número de propaganda.</p></sc-if>
+      </div>
+      <div style="background:#fff;border-radius:16px;overflow:hidden">
+        <div onClick="{{ t2 }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;cursor:pointer;font-weight:700;color:#22392B">Nunca fiz Pilates. Sou muito parado, serve pra mim?<span style="font-family:'Lora',serif;font-size:20px;color:#3E5C48">{{ i2 }}</span></div>
+        <sc-if value="{{ o2 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:0 26px 22px;color:#4A5548;font-size:15px">Serve — e é exatamente pra quem está parado. O exercício é prescrito no seu nível, não em turma seguindo aula pronta.</p></sc-if>
+      </div>
+      <div style="background:#fff;border-radius:16px;overflow:hidden">
+        <div onClick="{{ t3 }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;cursor:pointer;font-weight:700;color:#22392B">Tenho hérnia de disco / já operei. Posso fazer?<span style="font-family:'Lora',serif;font-size:20px;color:#3E5C48">{{ i3 }}</span></div>
+        <sc-if value="{{ o3 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:0 26px 22px;color:#4A5548;font-size:15px">Casos pós-cirúrgicos e com hérnia são parte da rotina aqui. É justamente por isso que a avaliação vem antes de qualquer exercício.</p></sc-if>
+      </div>
+      <div style="background:#fff;border-radius:16px;overflow:hidden">
+        <div onClick="{{ t4 }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;cursor:pointer;font-weight:700;color:#22392B">Atende convênio?<span style="font-family:'Lora',serif;font-size:20px;color:#3E5C48">{{ i4 }}</span></div>
+        <sc-if value="{{ o4 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:0 26px 22px;color:#4A5548;font-size:15px">[INSERIR: atendimento particular com recibo para reembolso / convênios aceitos].</p></sc-if>
+      </div>
+      <div style="background:#fff;border-radius:16px;overflow:hidden">
+        <div onClick="{{ t5 }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;cursor:pointer;font-weight:700;color:#22392B">Quanto tempo dura cada sessão?<span style="font-family:'Lora',serif;font-size:20px;color:#3E5C48">{{ i5 }}</span></div>
+        <sc-if value="{{ o5 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:0 26px 22px;color:#4A5548;font-size:15px">[INSERIR DURAÇÃO]. Você reserva o horário e ele é seu.</p></sc-if>
+      </div>
+      <div style="background:#fff;border-radius:16px;overflow:hidden">
+        <div onClick="{{ t6 }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;cursor:pointer;font-weight:700;color:#22392B">Se eu precisar remarcar?<span style="font-family:'Lora',serif;font-size:20px;color:#3E5C48">{{ i6 }}</span></div>
+        <sc-if value="{{ o6 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:0 26px 22px;color:#4A5548;font-size:15px">É só avisar com [INSERIR PRAZO] de antecedência pelo WhatsApp e a gente reagenda sem custo.</p></sc-if>
+      </div>
+      <div style="background:#fff;border-radius:16px;overflow:hidden">
+        <div onClick="{{ t7 }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;cursor:pointer;font-weight:700;color:#22392B">Onde fica o studio?<span style="font-family:'Lora',serif;font-size:20px;color:#3E5C48">{{ i7 }}</span></div>
+        <sc-if value="{{ o7 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;padding:0 26px 22px;color:#4A5548;font-size:15px">[INSERIR ENDEREÇO] — [INSERIR REFERÊNCIA / estacionamento].</p></sc-if>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section data-screen-label="CTA final" style="background:#2C4A38;color:#EDEFE6">
+    <div style="max-width:820px;margin:0 auto;padding:96px 24px;display:flex;flex-direction:column;gap:22px;text-align:center;align-items:center">
+      <h2 style="font-family:'Lora',serif;font-weight:600;font-size:38px;line-height:1.2;margin:0;color:#fff;text-wrap:pretty">A diferença entre continuar assim e começar a resolver é uma conversa de cinco minutos no WhatsApp.</h2>
+      <p style="margin:0;color:#C6D4C4;max-width:56ch">Você já sabe o que acontece se deixar pra depois: mais um mês de pomada, mais uma noite mal dormida, mais uma coisa que você deixou de fazer.</p>
+      <p style="margin:0;color:#fff;max-width:56ch">Chama a gente, conta onde dói. Se for caso nosso, marcamos sua avaliação. Se não for, a gente te aponta o caminho certo.</p>
+      <a href="{{ waLink }}" target="_blank" style="display:inline-block;background:#fff;color:#2C4A38;border-radius:999px;padding:17px 38px;font-size:16px;font-weight:700;margin-top:8px" style-hover="background:#EDEFE6;color:#22392B;text-decoration:none">Chamar no WhatsApp agora</a>
+      <div style="font-size:13px;color:#A9C3AE">Resposta em até 1 hora útil • Avaliação com plano por escrito • Sem compromisso</div>
+      <div style="border-top:1px solid rgba(255,255,255,.18);margin-top:28px;padding-top:28px;font-size:15px;color:#C6D4C4;max-width:60ch;display:flex;flex-direction:column;gap:12px">
+        <p style="margin:0"><strong style="color:#fff">P.S.</strong> — Dor que volta toda semana não é falta de disciplina sua. É tratamento parando na primeira camada.</p>
+        <p style="margin:0">Desinflamar, soltar e fortalecer: as três, na ordem, com acompanhamento. É isso que muda o jogo.</p>
+        <p style="margin:0">A agenda de avaliações de [MÊS] está aberta. <a href="{{ waLink }}" target="_blank" style="color:#fff;text-decoration:underline" style-hover="color:#A9C3AE">Quero minha avaliação</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer style="background:#22392B;color:#A9C3AE">
+    <div style="max-width:1140px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;font-size:14px">
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="font-family:'Lora',serif;font-size:18px;color:#fff">STUDIO NIDO ALENCAR</div>
+        <div>RUA&nbsp; DA VOVO MATILDA,255</div>
+        <div>[INSERIR REFERÊNCIA / estacionamento]</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="color:#fff;font-weight:700">Horários</div>
+        <div>24/7</div>
+        <a href="{{ waLink }}" target="_blank" style="color:#EDEFE6" style-hover="color:#fff">WhatsApp: [DDD] [NÚMERO]</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="color:#fff;font-weight:700">Responsável técnico</div>
+        <div>NIDO ALENCAR</div>
+        <div>SITE CONSTRUIDO PARA AMOSTRA (FICTICIO)</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="{{ waLink }}" target="_blank" aria-label="Chamar no WhatsApp" style="position:fixed;bottom:24px;right:24px;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:50" style-hover="background:#1EBE5A;text-decoration:none">
+    <svg width="30" height="30" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.5.8 4.9 2.2 6.9L4.5 28l6.4-1.7c1.9 1 4 1.6 5.1 1.6 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1 0-3-.5-4.7-1.5l-.4-.2-3.8 1 1-3.6-.3-.4c-1.3-1.8-2-3.9-2-5.2C5.8 9.4 10.4 5 16 5s10.2 4.4 10.2 9.9-4.6 9.9-10.2 9.9zm5.6-7.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.5-.3z"></path></svg>
+  </a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;headlineVariante&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;B — mecanismo (recomendada)&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;A — dor&quot;, &quot;B — mecanismo (recomendada)&quot;, &quot;C — resultado&quot;], &quot;section&quot;: &quot;Teste A/B&quot;},
+  &quot;whatsappNumero&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;55DDDNUMERO&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contato&quot;}
+}">
+class Component extends DCLogic {
+  state = { open: -1 };
+  renderVals() {
+    const headlines = {
+      'A — dor': 'Alivia na hora e a dor volta depois?',
+      'B — mecanismo (recomendada)': 'O protocolo que trata a dor em 3 camadas',
+      'C — resultado': 'Volte a treinar, dormir e trabalhar sem dor'
+    };
+    const num = (this.props.whatsappNumero ?? '55DDDNUMERO').replace(/\D/g, '') || '5500000000000';
+    const vals = {
+      headline: headlines[this.props.headlineVariante ?? 'B — mecanismo (recomendada)'] ?? headlines['B — mecanismo (recomendada)'],
+      waLink: 'https://wa.me/' + num + '?text=' + encodeURIComponent('Oi! Vim pelo site e quero agendar minha avaliação')
+    };
+    for (let i = 0; i < 8; i++) {
+      const open = this.state.open === i;
+      vals['o' + i] = open;
+      vals['i' + i] = open ? '−' : '+';
+      vals['t' + i] = () => this.setState(s => ({ open: s.open === i ? -1 : i }));
+    }
+    return vals;
+  }
+}
+</script>
+</body>
+</html>

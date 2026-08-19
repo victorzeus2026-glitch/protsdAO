@@ -1,0 +1,16 @@
+# Studio Nido Alencar — Landing Page
+
+## Estrutura
+- index.html — página completa
+- css/style.css — estilos (responsivo mobile + desktop)
+- js/main.js — acordeão do FAQ + evento click_whatsapp (GA4/Pixel)
+- img/ — fotos do site
+
+## Antes de publicar
+1. TROQUE o número do WhatsApp: busque "5500000000000" no index.html e substitua pelo número real com código do país + DDD (ex: 5581999999999).
+2. Confira os textos que ainda têm valores de exemplo (preços R$ 999,99, CREFITO, nota do Google, "(R$ [X] por mês)", "[DDD] [NÚMERO]" no rodapé).
+3. Instale GA4 e Pixel da Meta no <head> — o js/main.js já dispara o evento click_whatsapp em todos os botões.
+4. Depoimentos: publicar só com autorização por escrito dos pacientes.
+
+## Hospedagem
+Suba a pasta inteira (index.html na raiz). Funciona em qualquer hospedagem estática: Hostinger, HostGator, Vercel, Netlify, GitHub Pages etc.
